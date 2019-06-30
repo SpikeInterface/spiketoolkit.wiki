@@ -1,6 +1,4 @@
-Welcome to the **spiketoolkit** wiki!
-
-## Installing the spike sorters
+## Installing the spike sorters used by **SpikeToolkit**
 
 Here is quick introduction and installation guide for the available spike sorters
 
