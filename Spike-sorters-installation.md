@@ -19,7 +19,7 @@ Mountainsort4 is a Python package and can be installed with `pip`
 pip install ml_ms4alg
 ```
 
-**note** Mountainsort4 at the moment can only be installed on UNIX systems
+**note:** Mountainsort4 at the moment can only be installed on UNIX systems
 
 ### Herding Spikes 2
 
@@ -45,7 +45,7 @@ SpyKING-CIRCUS is a Python package and can be installed with `pip`
 pip install spyking-circus --no-binary=mpi4py
 ```
 
-**note** SpyKING-CIRCUS requires an MPI installation. On UNIX machines you can install MPICH:
+**note:** SpyKING-CIRCUS requires an MPI installation. On UNIX machines you can install MPICH:
 
 ```
 sudo apt-get install mpich libmpich-dev
